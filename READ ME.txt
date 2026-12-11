@@ -1,0 +1,9 @@
+READ ME
+
+Run using the following;
+
+python mt_cnn_bilstm_mha_experiments.py --quick                                   # smoke test, ~minutes
+python mt_cnn_bilstm_mha_experiments.py --groups main deep_baselines ablation     # Tables 5 and 6
+python mt_cnn_bilstm_mha_experiments.py --groups main --horizons 4 24 96          # longer horizons
+python mt_cnn_bilstm_mha_experiments.py --groups lambda                           # loss-weight sweep
+python mt_cnn_bilstm_mha_experiments.py --summarize-only                          # rebuild tables/figures
